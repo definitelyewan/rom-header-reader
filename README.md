@@ -1,0 +1,1 @@
+reads the header of nes. snes, gb, gba, and ds roms.
